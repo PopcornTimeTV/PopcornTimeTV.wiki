@@ -4,7 +4,9 @@ An Apple TV 4 application to torrent movies and tv shows for streaming. A simple
 
 ##Navigation
 
-[Building PopcornTime](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/Building-PopcornTime)
+[Building Popcorn Time](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/Building-Popcorn-Time)
+
+[Archiving Popcorn Time](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/Archiving-Popcorn-Time)
 
 [FAQ](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/FAQ)
 
