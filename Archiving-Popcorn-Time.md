@@ -6,7 +6,11 @@
 
 ## Archiving the project
 
-Open `.xcworkspace` file and select **Product->Archive** in the menubar. 
+Open `.xcworkspace` file and select the scheme you want to archive for. Change the build device to **"Generic (Platform) Device"**.
+
+![Generic Device](https://i.imgur.com/OSpcgjK.png)
+
+Select **Product->Archive** in the menubar. 
 
 ![Archive](https://i.imgur.com/buuNczc.png)
 
