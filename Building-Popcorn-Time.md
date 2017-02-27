@@ -23,8 +23,13 @@ cd ~/Desktop/PopcornTimeTV
 swift install.swift
 ```
 Follow the instructions to get setup and running.
-
 Note: You can always re-run the install script to update to the latest available version.
+
+**Alternatively you may chose to run if you're having issues with the install script**
+```
+cd ~/Desktop/PopcornTimeTV
+pod repo update; pod install;
+```
 
 ## Opening the project
 
