@@ -1,6 +1,6 @@
 ##Overview
 
-An Apple TV 4 application to torrent movies and tv shows for streaming. A simple and easy to use application based on TVML to bring the native desktop PopcornTime experience to Apple TV. The applications pulls from multiple databases to display the latest movies and tv shows to stream.
+An Apple TV 4 application to torrent movies and tv shows for streaming. A simple and easy to use application based on UIKit to bring the native desktop PopcornTime experience to Apple TV. The applications pulls from multiple databases to display the latest movies and tv shows to stream.
 
 ##Navigation
 
