@@ -2,7 +2,6 @@
 
 * Ability to [build Popcorn Time](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/Building-PopcornTime) and conform to all associated requirements.
 * iTunes 12.0+ (Included with macOS Sierra).
-* [Cydia Impactor](https://cydia.saurik.com/api/latest/1).
 
 ## Archiving the project
 
@@ -44,12 +43,6 @@ Locate **"PopcornTime"** and right-click on the app and choose **"Show in Finder
 
 ![IPA](https://i.imgur.com/hvvWDKL.png)
 
-## Resigning and installing to device:
+## Installing:
 
-Open Impactor and connect your device. Once the device has been connected and recognised, drag the `.ipa` file into the window.
-
-![Impactor](https://i.imgur.com/RJx6zDo.png)
-
-Follow the on screen instructions and the app will install to your device.
-
-If you have any issues, do not hesitate to [create an issue](https://github.com/PopcornTimeTV/PopcornTimeTV/issues/new)
+To install the **.ipa** please follow our [Installing Guide](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/Installing-Popcorn-Time)
