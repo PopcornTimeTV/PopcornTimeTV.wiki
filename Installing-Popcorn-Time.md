@@ -1,6 +1,6 @@
 ### Requirements
 
-* [Impactor](https://cydia.saurik.com/api/latest/1).
+* [Cydia Impactor](https://cydia.saurik.com/api/latest/1).
 * An **.ipa** either from the [Archiving Guide](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/Archiving-Popcorn-Time) or from the [Latest Release](https://github.com/PopcornTimeTV/PopcornTimeTV/releases/latest).
 
 ## Resigning and installing to device:
