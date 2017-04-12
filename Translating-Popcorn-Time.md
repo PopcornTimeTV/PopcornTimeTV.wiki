@@ -1,6 +1,6 @@
 ### Requirements
 
-* [Base Localisation File](https://raw.githubusercontent.com/PopcornTimeTV/PopcornTimeTV/tree/master/PopcornTime/Supporting%20Files/Base.xliff).
+* [Base Localisation File](https://github.com/PopcornTimeTV/PopcornTimeTV/blob/master/PopcornTime/Supporting%20Files/Base.xliff?raw=true).
 * Sufficient knowledge in English to translate the project.
 * A text editor that supports **.xliff** files.
 
