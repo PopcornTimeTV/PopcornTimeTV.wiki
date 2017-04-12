@@ -1,6 +1,6 @@
 ### Requirements
 
-* Ability to [build Popcorn Time](https://github.com/PopcornTimeTV/PopcornTimeTV/wiki/Building-PopcornTime) and conform to all associated requirements.
+* Ability to build popcorn time
 * iTunes 12.0+ (Included with macOS Sierra).
 
 ## Archiving the project
