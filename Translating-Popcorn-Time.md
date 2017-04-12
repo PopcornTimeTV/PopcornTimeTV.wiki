@@ -16,4 +16,4 @@ Scroll through the file, replacing `<!-- Translation goes here -->` with your tr
 
 If you have any problems understanding what is to be translated/the context, please don't hesitate to [Create an Issue](https://github.com/PopcornTimeTV/PopcornTimeTV/issues/new).
 
-When finished, save the file and rename it the language code used above. [Create an Issue](https://github.com/PopcornTimeTV/PopcornTimeTV/issues/new), uploading the file. The issue will then be marked with the `Localisation` tag until it has been tested and we are happy with the translations.
+When finished, save the file and rename it the language code used above. [Create an Issue](https://github.com/PopcornTimeTV/PopcornTimeTV/issues/new) and attach the translated **.xliff** file. The issue will then be marked with the `Localisation` tag until it has been tested and we are happy with the translations.
