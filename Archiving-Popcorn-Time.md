@@ -1,6 +1,6 @@
 ### Requirements
 
-* Ability to build popcorn time
+* Ability to build popcorn time.
 * iTunes 12.0+ (Included with macOS Sierra).
 
 ## Archiving the project
