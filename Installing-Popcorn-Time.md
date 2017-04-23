@@ -10,3 +10,7 @@ Open Impactor and connect your device. Once the device has been connected and re
 ![Impactor](https://i.imgur.com/RJx6zDo.png)
 
 Follow the on screen instructions and the app will install to your device.
+
+## Important
+
+If you have not paid for a developer account, this process will have to be repeated every 7 days to renew the signing certificates. You will know when your certificate has expired when the app crashes upon launch.
