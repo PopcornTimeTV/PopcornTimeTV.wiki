@@ -4,6 +4,14 @@
 * Sufficient knowledge in English to translate the project.
 * A text editor that supports **.xliff** files.
 
+## Already translated languages
+
+- [x] English
+- [x] Spanish
+- [x] Brazilian Portugese 
+- [x] Arabic
+- [x] Italian
+
 ## Translating the project
 
 Open the Base Localisation file and replace the text `Language code goes here`, inside every `<file>` tag with your language's ISO 639 code.
